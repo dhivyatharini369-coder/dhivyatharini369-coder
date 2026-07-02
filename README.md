@@ -42,13 +42,13 @@ Prime Directive: Turn raw data into real-world impact
 
 ---
 
-## 📖 Origin Story
+## 📖 about 
 
 > A dedicated Computer Science Engineering student forged in the world of **Data Science** and **Web Development**, driven to solve complex real-world problems by fusing data-driven insight with scalable code. Currently on a mission of continuous growth — training in new skills, seeking alliances on innovative projects, and looking to team up with industry professionals to take on real-world challenges.
 
 ---
 
-## 📡 Signal the Avenger
+## 📡 contact me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/dhivyatharinibalakumar-ab07043b0" target="_blank">
@@ -62,6 +62,3 @@ Prime Directive: Turn raw data into real-world impact
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1a1a,100:ED1D24&height=120&section=footer" width="100%"/>
 
 <p align="center"><i>🟡 "I can do this all day." — probably said while debugging 🟡</i></p>
-  
-
-
