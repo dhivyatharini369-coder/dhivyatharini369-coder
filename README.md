@@ -1,4 +1,12 @@
 ## Hi there 👋
+const dhivyatharini = {
+  name        : "Dhivyatharini Balakumar",
+  location    : "Chennai, Tamil Nadu, IN",
+  degree      : "B.E CSE @ C. Abdul Hakeem College of Engineering & Technology (2024 - 2028)",
+  interests   : ["Data Science", "Web Development", "Machine Learning"],
+  currentFocus: "Turning data into decisions, one model at a time",
+  funFact     : "Believes every dataset has a story waiting to be told"
+};
 
 <!--
 **dhivyatharini369-coder/dhivyatharini369-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
