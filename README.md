@@ -1,54 +1,54 @@
-<h1 align="center">Hi 👋, I'm Dhivyatharini Balakumar</h1>
-<h3 align="center">CSE Student | Data Science Enthusiast | Aspiring Web Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ED1D24,100:1a1a1a&height=220&section=header&text=DHIVYATHARINI%20BALAKUMAR&fontSize=42&fontColor=FFD700&fontAlignY=40&animation=fadeIn&desc=Data%20Science%20Avenger%20in%20Training&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F7931E&center=true&vCenter=true&width=600&lines=Data-driven+insights+%E2%9E%9C+Scalable+solutions;Learning+SQL+%7C+Python+%7C+TensorFlow;Always+exploring%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=ED1D24&center=true&vCenter=true&width=650&lines=With+great+data+comes+great+responsibility;CSE+Student+%7C+Data+Science+Enthusiast;Assembling+skills+in+Python%2C+SQL+%26+TensorFlow" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ALIAS-Data%20Whisperer-ED1D24?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/BASE-Chennai%2C%20Tamil%20Nadu-FFD700?style=for-the-badge&labelColor=1a1a1a" />
+  <img src="https://img.shields.io/badge/STATUS-Recruit%20@%20CAHCET-ED1D24?style=for-the-badge&labelColor=1a1a1a" />
 </p>
 
 ---
 
-### 🧠 Who Am I?
+## 🛡️ Hero Dossier
 
-```js
-const dhivyatharini = {
-  name        : "Dhivyatharini Balakumar",
-  location    : "Chennai, Tamil Nadu, IN",
-  degree      : "B.E CSE @ C. Abdul Hakeem College of Engineering & Technology (2024 - 2028)",
-  interests   : ["Data Science", "Web Development", "Machine Learning"],
-  currentFocus: "Turning data into decisions, one model at a time",
-  funFact     : "Believes every dataset has a story waiting to be told"
-};
+```yaml
+Codename:      Dhivyatharini Balakumar
+Origin:        Chennai, Tamil Nadu, India
+Faction:       C. Abdul Hakeem College of Engineering & Technology
+Mission:       B.E in Computer Science Engineering (2024 - 2028)
+Training Grounds: Anna University, Chennai (2024)
+Specialization: Data Science & Web Development
+Prime Directive: Turn raw data into real-world impact
 ```
 
 ---
 
-### 🎓 Education
-
-- **B.E, Computer Science Engineering**
-  C. Abdul Hakeem College of Engineering & Technology — *Aug 2024 – Aug 2028*
-- **Anna University, Chennai** — *2024*
-
----
-
-### 🛠️ Top Skills
+## ⚡ Powers & Abilities
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-ED1D24?style=for-the-badge&logo=python&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/SQL-1a1a1a?style=for-the-badge&logo=mysql&logoColor=FFD700" />
+  <img src="https://img.shields.io/badge/TensorFlow-ED1D24?style=for-the-badge&logo=tensorflow&logoColor=FFD700" />
 </p>
 
----
-
-### 💡 About Me
-
-A dedicated Computer Science Engineering student with a strong academic foundation and growing expertise in **Data Science** and **Web Development**. I'm driven by a passion for using technology to solve complex, real-world problems — focusing on the intersection of data-driven insights and scalable software solutions.
-
-I'm committed to continuous learning and always on the lookout for opportunities to contribute to innovative projects, collaborate with industry professionals, and apply an analytical mindset to real-world challenges.
+| Infinity Stone | Skill | Power Level |
+|---|---|---|
+| 🔴 Reality | Python | ⭐⭐⭐⭐ |
+| 🟡 Mind | SQL | ⭐⭐⭐⭐ |
+| 🟠 Soul | TensorFlow | ⭐⭐⭐ |
 
 ---
 
-### 📫 Connect with Me
+## 📖 Origin Story
+
+> A dedicated Computer Science Engineering student forged in the world of **Data Science** and **Web Development**, driven to solve complex real-world problems by fusing data-driven insight with scalable code. Currently on a mission of continuous growth — training in new skills, seeking alliances on innovative projects, and looking to team up with industry professionals to take on real-world challenges.
+
+---
+
+## 📡 Signal the Avenger
 
 <p align="left">
   <a href="https://www.linkedin.com/in/dhivyatharinibalakumar-ab07043b0" target="_blank">
@@ -59,14 +59,9 @@ I'm committed to continuous learning and always on the lookout for opportunities
   </a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1a1a,100:ED1D24&height=120&section=footer" width="100%"/>
 
-<p align="center"><i>Thanks for stopping by! ✨</i></p>
+<p align="center"><i>🟡 "I can do this all day." — probably said while debugging 🟡</i></p>
+  
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
